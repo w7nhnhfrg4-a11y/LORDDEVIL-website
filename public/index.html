@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#090909" />
+  <meta name="description" content="The official LORDDEVIL personal website." />
+  <title>LORDDEVIL — Official Website</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">LD</span><span>LORD<span class="red">DEVIL</span></span></a>
+    <nav><a href="#about">About</a><a href="#highlights">Highlights</a><a href="#community">Community</a></nav>
+    <div class="header-actions"><span id="user-chip" class="user-chip hidden"></span><button id="auth-open" class="btn btn-outline">Sign in</button><button id="logout" class="btn btn-outline hidden">Log out</button><button id="menu-toggle" class="menu-toggle" aria-label="Open menu">☰</button></div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content reveal">
+        <div class="eyebrow"><span class="pulse"></span> THE OFFICIAL PERSONAL WEBSITE</div>
+        <h1>ENTER THE<br><span class="outline">LORDDEVIL</span><br><span class="red">UNIVERSE.</span></h1>
+        <p class="hero-copy">A personal space. A bold identity. No limits.<br>Welcome to my world.</p>
+        <div class="hero-actions"><a class="btn btn-red" href="#about">Explore the site <span>↗</span></a><button id="hero-auth" class="btn btn-glass">Join the community</button></div>
+        <div class="hero-meta"><span>01 <i>—</i> PERSONAL</span><span>02 <i>—</i> COMMUNITY</span><span>03 <i>—</i> LEGACY</span></div>
+      </div>
+      <div class="hero-art reveal" aria-label="Decorative red LORDDEVIL emblem">
+        <div class="ring ring-a"></div><div class="ring ring-b"></div><div class="sigil">LD</div><div class="art-caption">LORDDEVIL <span>EST. 2026</span></div>
+      </div>
+      <div class="scroll-hint">SCROLL TO EXPLORE <span>↓</span></div>
+    </section>
+
+    <section id="about" class="section about-section">
+      <div class="section-kicker">01 / THE PERSON</div><div class="section-heading"><h2>MORE THAN<br><span class="red">A NAME.</span></h2><p>This is my corner of the internet — a place to share my interests, connect with people and build something of my own.</p></div>
+      <div class="about-grid"><article class="info-card"><span class="card-number">01</span><div class="card-icon">✦</div><h3>THE IDENTITY</h3><p>LORDDEVIL. One name, one vision, always moving forward.</p></article><article class="info-card"><span class="card-number">02</span><div class="card-icon">⌁</div><h3>THE MINDSET</h3><p>Stay curious. Keep improving. Make every move count.</p></article><article class="info-card"><span class="card-number">03</span><div class="card-icon">◈</div><h3>THE COMMUNITY</h3><p>A place for visitors and members to meet and chat.</p></article></div>
+    </section>
+
+    <section id="highlights" class="section highlight-section">
+      <div class="section-kicker">02 / THE HIGHLIGHTS</div><div class="section-heading"><h2>MY WORLD.<br><span class="red">MY RULES.</span></h2><p>Personalize these cards with your own projects, favorite games, achievements or goals.</p></div>
+      <div class="feature-grid"><div class="feature feature-wide"><span class="feature-tag">01 — INTERESTS</span><h3>WHAT I'M<br>INTO.</h3><p>Gaming, creativity, learning and discovering new things.</p><span class="feature-symbol">✳</span></div><div class="feature"><span class="feature-tag">02 — GOALS</span><h3>BUILT TO<br>GROW.</h3><p>Big goals. Consistent progress.</p><span class="feature-symbol">↗</span></div></div>
+    </section>
+
+    <section id="community" class="section community-section">
+      <div class="section-kicker">03 / THE COMMUNITY</div><div class="community-banner"><div><div class="section-kicker">YOU'RE INVITED</div><h2>THE CHAT<br><span class="red">IS OPEN.</span></h2><p>Sign in to join the live community chat.</p></div><button id="community-auth" class="btn btn-red">Join now ↗</button></div>
+      <div class="chat-panel"><div class="chat-head"><div><span class="live-dot"></span><strong>COMMUNITY CHAT</strong><small id="chat-status">Sign in to connect</small></div><span class="chat-lock">● LIVE</span></div><div id="chat-messages" class="chat-messages"><div class="empty-chat">Your community conversation will appear here.</div></div><form id="chat-form" class="chat-form"><input id="chat-input" maxlength="500" placeholder="Sign in to send a message..." disabled /><button class="btn btn-red" disabled id="chat-send">Send ↗</button></form></div>
+    </section>
+
+    <section id="admin" class="section admin-section hidden">
+      <div class="section-kicker">04 / CONTROL ROOM</div><div class="section-heading"><h2>ADMIN<br><span class="red">DASHBOARD.</span></h2><p>Manage your community from one place.</p></div>
+      <div class="stats-grid"><div class="stat-card"><span>MEMBERS</span><strong id="stat-users">—</strong></div><div class="stat-card"><span>CHAT MESSAGES</span><strong id="stat-messages">—</strong></div><div class="stat-card"><span>ADMINS</span><strong id="stat-admins">—</strong></div></div>
+      <div class="admin-columns"><div class="admin-box"><h3>REGISTERED MEMBERS</h3><div id="admin-users" class="admin-list"></div></div><div class="admin-box"><h3>RECENT CHAT MESSAGES</h3><div id="admin-messages" class="admin-list"></div></div></div>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#"><span class="brand-mark">LD</span><span>LORD<span class="red">DEVIL</span></span></a><span>© <span id="year"></span> LORDDEVIL. ALL RIGHTS RESERVED.</span><a href="#">BACK TO TOP ↑</a></footer>
+
+  <button id="music-toggle" class="music-toggle" aria-label="Toggle background music"><span class="music-bars"><i></i><i></i><i></i></span><span id="music-label">SOUND OFF</span></button>
+  <div id="toast" class="toast" role="status"></div>
+
+  <dialog id="auth-modal" class="auth-modal"><button class="modal-close" id="modal-close" aria-label="Close">×</button><div class="modal-kicker">WELCOME TO THE COMMUNITY</div><h2 id="auth-title">SIGN <span class="red">IN.</span></h2><form id="auth-form"><div id="name-field" class="field hidden"><label for="auth-name">USERNAME</label><input id="auth-name" autocomplete="username" minlength="2" maxlength="24" /></div><div class="field"><label for="auth-email">EMAIL</label><input id="auth-email" type="email" required autocomplete="email" /></div><div class="field"><label for="auth-password">PASSWORD</label><input id="auth-password" type="password" required minlength="10" autocomplete="current-password" /></div><button id="auth-submit" class="btn btn-red full">SIGN IN ↗</button></form><p class="switch-auth"><span id="switch-label">New here?</span> <button id="switch-mode">Create an account</button></p><p class="modal-note">Passwords are securely hashed on the server.</p></dialog>
+  <script src="/socket.io/socket.io.js"></script><script src="/app.js"></script>
+</body></html>
